@@ -1,0 +1,24 @@
+{
+  "name": "mundial-2026-crud",
+  "version": "1.0.0",
+  "description": "Proyecto final sencillo de Programacion Web con CRUD de partidos del Mundial 2026.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "bootstrap",
+    "javascript",
+    "sqlite",
+    "crud"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}

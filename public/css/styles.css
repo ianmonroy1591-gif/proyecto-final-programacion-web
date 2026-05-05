@@ -1,0 +1,64 @@
+:root {
+  --azul: #0b3d91;
+  --verde: #138a36;
+  --rojo: #c1121f;
+  --gris-claro: #f5f7fb;
+}
+
+body {
+  background-color: var(--gris-claro);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  background-color: var(--azul);
+}
+
+.hero {
+  background: linear-gradient(rgba(11, 61, 145, 0.82), rgba(11, 61, 145, 0.82)),
+    url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=80');
+  background-position: center;
+  background-size: cover;
+  color: white;
+  padding: 90px 0;
+}
+
+.section-title {
+  color: var(--azul);
+  font-weight: 700;
+}
+
+.card,
+.table,
+.form-control,
+.form-select,
+.btn {
+  border-radius: 8px;
+}
+
+.badge-fase {
+  background-color: var(--verde);
+}
+
+.btn-primary {
+  background-color: var(--azul);
+  border-color: var(--azul);
+}
+
+.btn-danger {
+  background-color: var(--rojo);
+  border-color: var(--rojo);
+}
+
+.footer {
+  background-color: #101820;
+  color: white;
+}
+
+.partido-card {
+  border-left: 6px solid var(--verde);
+}
+
+.acciones-tabla {
+  min-width: 210px;
+}

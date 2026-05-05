@@ -43,6 +43,18 @@ npm start
 http://localhost:3000
 ```
 
+Si el puerto 3000 esta ocupado, se puede iniciar en otro puerto:
+
+```bash
+PORT=3001 npm start
+```
+
+Y abrir:
+
+```text
+http://localhost:3001
+```
+
 La base de datos se crea automaticamente en la carpeta `db/mundial2026.db`.
 
 ## Estructura principal
